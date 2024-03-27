@@ -7,7 +7,7 @@ We live in a world where humans are connected with thoughts. Culture differentia
 Living in Asia, China has a huge socioeconomic influence since the old times. Nowadays, China remotely influences the East with businesses in Southeast Asia.
 
 ### Why am I interested to learn Chinese culture?
-Chineses are everywhere, no wonder there are many Chinatowns. Their culture teaches them to learn the world with their communities.
+Chineses are everywhere, no wonder there are many Chinatowns. Their culture teaches them to learn the world along with their communities.
 
 ### Why do I learn Mandarin than other dialects?
 Mandarin is the language that unites Chineses around the world. It is used by Chinese citizens and Chinese descents.
