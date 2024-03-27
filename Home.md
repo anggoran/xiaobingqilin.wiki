@@ -1,19 +1,19 @@
 # Contexts
 
 ### Why do I need to interact with the world globally?
-(to be edited)
+We live in a world where humans are connected with thoughts. Culture differentiates us, but it what makes us special. Language is a concept to sense culture.
 
 ### Why am I attracted to China influence on the world?
-(to be edited)
+Living in Asia, China has a huge socioeconomic influence since the old times. Nowadays, China remotely influences the East with businesses in Southeast Asia.
 
 ### Why am I interested to learn Chinese culture?
-(to be edited)
+Chineses are everywhere, no wonder there are many Chinatowns. Their culture teaches them to learn the world with their communities.
 
 ### Why do I learn Mandarin than other dialects?
-(to be edited)
+Mandarin is the language that unites Chineses around the world. It is used by Chinese citizens and Chinese descents.
 
 ### Why I choose to learn the simplified version?
-
+There are more users of simplified than traditional version. Mainland China also uses simplified as the writing system. 
 
 # Issues
 
